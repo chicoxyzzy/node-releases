@@ -2873,6 +2873,14 @@
   },
   {
     "name": "nodejs",
+    "version": "24.23.0",
+    "date": "2026-11-30",
+    "lts": "Krypton",
+    "security": false,
+    "v8": "13.6.233.17"
+  },
+  {
+    "name": "nodejs",
     "version": "25.0.0",
     "date": "2025-10-15",
     "lts": false,
@@ -3059,6 +3067,14 @@
     "name": "nodejs",
     "version": "26.13.0",
     "date": "2026-10-28",
+    "lts": "Lithium",
+    "security": false,
+    "v8": "14.6.202.34"
+  },
+  {
+    "name": "nodejs",
+    "version": "26.14.0",
+    "date": "2026-11-30",
     "lts": "Lithium",
     "security": false,
     "v8": "14.6.202.34"
