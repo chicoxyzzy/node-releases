@@ -3134,5 +3134,13 @@
     "lts": false,
     "security": false,
     "v8": "15.6.75.60"
+  },
+  {
+    "name": "nodejs",
+    "version": "27.0.0-alpha.0.3.0",
+    "date": "2026-12-09",
+    "lts": false,
+    "security": false,
+    "v8": "15.6.75.60"
   }
 ]
