@@ -1,6 +1,6 @@
 {
   "name": "node-releases",
-  "version": "2.0.70",
+  "version": "2.0.71",
   "description": "Node.js releases data",
   "type": "module",
   "files": [
